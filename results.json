@@ -1,0 +1,39 @@
+{
+  "railway_claim_check_20min_1gb_0_3core": {
+    "memory_usd": 0.00926,
+    "cpu_usd": 0.005556,
+    "total_usd": 0.014816,
+    "total_cents": 1.482
+  },
+  "hundred_claim_tasks_usd": 1.48,
+  "four_service_vpe_20min": {
+    "minutes": 20,
+    "per_service_usd": {
+      "web": 0.014816,
+      "worker": 0.014816,
+      "redis": 0.005556,
+      "postgres": 0.012964
+    },
+    "total_usd": 0.0482,
+    "total_cents": 4.82,
+    "hundred_vpes_usd": 4.82
+  },
+  "four_service_vpe_60min": {
+    "minutes": 60,
+    "per_service_usd": {
+      "web": 0.044448,
+      "worker": 0.044448,
+      "redis": 0.016668,
+      "postgres": 0.038892
+    },
+    "total_usd": 0.1445,
+    "total_cents": 14.45,
+    "hundred_vpes_usd": 14.45
+  },
+  "idle_awake_overnight_3_5gb_24h": {
+    "mem_gb": 3.5,
+    "hours": 24,
+    "usd": 2.3335
+  },
+  "memory_share_of_claim_task_pct": 62.5
+}
